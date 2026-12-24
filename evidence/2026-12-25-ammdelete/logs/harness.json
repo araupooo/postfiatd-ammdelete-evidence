@@ -1,0 +1,255 @@
+{
+  "cases": [
+    {
+      "case": "tx_format_type40_delegatable_required_assets",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "must_delete_acct_privilege_declared",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_non_universal_rejected",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_universal_bits_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_amm_off_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "fix_universal_number_off_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "base_fee_default_no_signers",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "base_fee_multisig_signers",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "ltamm_object_fields",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "keylet_pair_order_insensitive",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "keylet_distinct_pair_distinct_key",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_same_issue_still_success",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_xrp_pair_still_success",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_no_amm_ter_no_amm",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_lp_positive_not_empty",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_lp_negative_not_empty",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_lp_zero_success",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_no_sender_check",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_same_issue_pair_no_amm",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_missing_amm_object_internal_discarded",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_missing_root_internal_discarded",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_no_trustlines_erases_both",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_few_trustlines_success",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_511_lines_plus_amm_one_call",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_512_lines_plus_amm_incomplete_then_success",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_600_lines_incomplete_partial_persist",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "cap_counts_skipped_amm_entry",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "incomplete_sandbox_applied_root_remains",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "nonzero_balance_line_internal_discarded",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "non_trustline_owned_object_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "dir_remove_failure_internal_discarded",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "empty_dir_delete_failure_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "owner_dir_absent_still_erases",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "cleanup_dangling_dir_entry_tef_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "repeat_call_after_incomplete_preclaim_still_passes",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "trustline_both_sides_amm_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "trustline_neither_side_amm_ter_no_amm",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "trustline_wrong_target_amm_ter_no_amm",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "trustline_missing_account_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "trustline_not_ripple_state_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "trustline_reserve_flag_absent_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "trustline_owner_count_non_amm_side_amm_low",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "trustline_owner_count_non_amm_side_amm_high",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "trust_delete_failure_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "invariant_success_exactly_one_root_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "invariant_success_zero_roots_fails",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "invariant_success_two_roots_fails",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "invariant_incomplete_zero_roots_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "invariant_unprivileged_root_deletion_fails",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "8b25f8550b10f8581771f7fedeae0f98a80af4719cf8ad642df1bcb28306ee58",
+  "overall_pass": true,
+  "passed": 49,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "synthetic": true,
+  "total": 49
+}
