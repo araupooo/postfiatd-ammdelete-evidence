@@ -1,0 +1,18 @@
+$ git clone pack9 clone-ammdelete
+$ cd clone-ammdelete && git rev-parse HEAD
+0271915d201c7da87ed0dbf9a6bd5d5920650718
+$ python3 evidence/2026-12-25-ammdelete/harness/model.py > /tmp/harness-out.json 2>/tmp/harness-err.log; echo exit:$?; cat /tmp/harness-err.log
+exit:0
+HARNESS PASS: 49/49 cases passed
+digest: 8b25f8550b10f8581771f7fedeae0f98a80af4719cf8ad642df1bcb28306ee58
+$ cd evidence/2026-12-25-ammdelete && sha256sum -c MANIFEST.sha256
+REPORT.md: OK
+INDEX.md: OK
+harness/model.py: OK
+scripts/verify-upstream-pin.sh: OK
+logs/harness.json: OK
+logs/harness.log: OK
+CLEAN CLONE PASS
+Note: this transcript and the regenerated 7-file MANIFEST.sha256
+were added after the clone above; the final manifest, including
+this transcript, is verified in ci-evidence.md.
